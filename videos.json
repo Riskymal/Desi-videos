@@ -1,0 +1,24 @@
+[
+    {
+        "uid": "v-id-1",
+        "videoTitle": "@riskyboyfriend Exclusive Video #1",
+        "categoryType": "exclusive", 
+        "thumbnailPath": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "streamtapeUrl": "https://seekstreaming.com/embed-xxxxxx.html", 
+        "totalViews": "45K views",
+        "uploadedTimeline": "1 day ago",
+        "videoDuration": "05:20",
+        "ratioFormat": "9:16" 
+    },
+    {
+        "uid": "v-id-2",
+        "videoTitle": "@riskyboyfriend Desi Hot Clip #2",
+        "categoryType": "desi", 
+        "thumbnailPath": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+        "streamtapeUrl": "https://seekstreaming.com/embed-yyyyyy.html", 
+        "totalViews": "82K views",
+        "uploadedTimeline": "3 days ago",
+        "videoDuration": "08:14",
+        "ratioFormat": "16:9" 
+    }
+]
